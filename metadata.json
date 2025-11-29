@@ -1,0 +1,5 @@
+{
+  "name": "CloudVault",
+  "description": "A secure, user-friendly cloud storage dashboard simulation allowing users to organize folders, upload files, and manage their digital assets with a modern UI.",
+  "requestFramePermissions": []
+}
